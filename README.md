@@ -4,7 +4,7 @@ Autonomous indoor exploration and mapping with a TurtleBot3, combining frontier 
 
 **Stack:** ROS 2 Jazzy · Python · TurtleBot3 · Cartographer · Gazebo · NumPy · Matplotlib
 
-[Project report](docs/report/mobile-robotics-report.pdf) · [Algorithm pseudocode](docs/algorithms.md) · [Setup and running](docs/setup.md) · [Implementation notes](docs/implementation-notes.md)
+[Project report](docs/report/mobile-robotics-report.pdf) · [Algorithm pseudocode](docs/algorithms.md) · [Setup and running](docs/setup.md) · [Implementation notes](docs/implementation-notes.md) · [Frontier handoff](docs/frontier-handoff.md)
 
 [![TurtleBot3 Burger and Waffle Pi hardware reference from ROBOTIS](https://emanual.robotis.com/assets/images/platform/turtlebot3/hardware_setup/turtlebot3_models.png)](https://emanual.robotis.com/docs/en/platform/turtlebot3/features/)
 
